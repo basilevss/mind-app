@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Mind</string>
+    <string name="default_board_name">Мои заметки</string>
+</resources>
